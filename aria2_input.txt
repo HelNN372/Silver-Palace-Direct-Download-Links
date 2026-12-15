@@ -1,0 +1,135 @@
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/f7f4912935787493600c5b041da4675e/base/full_package_1.0.1.0.zip.001
+  out=full_package_1.0.1.0.zip.001
+  checksum=md5:f7f4912935787493600c5b041da4675e
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/92a218ae747abb9ce7a98c20ffec60ff/base/full_package_1.0.1.0.zip.002
+  out=full_package_1.0.1.0.zip.002
+  checksum=md5:92a218ae747abb9ce7a98c20ffec60ff
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/9b339726a54f36c4426c8c12c8c3e8a7/base/full_package_1.0.1.0.zip.003
+  out=full_package_1.0.1.0.zip.003
+  checksum=md5:9b339726a54f36c4426c8c12c8c3e8a7
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/c0d9b804eb6b26f7bffefacab103e8e2/base/full_package_1.0.1.0.zip.004
+  out=full_package_1.0.1.0.zip.004
+  checksum=md5:c0d9b804eb6b26f7bffefacab103e8e2
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/dbb517016a1e338cd53903fffd86130e/base/full_package_1.0.1.0.zip.005
+  out=full_package_1.0.1.0.zip.005
+  checksum=md5:dbb517016a1e338cd53903fffd86130e
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/d1fd7af6143dfc4fcce1d6b3e1c43aa5/base/full_package_1.0.1.0.zip.006
+  out=full_package_1.0.1.0.zip.006
+  checksum=md5:d1fd7af6143dfc4fcce1d6b3e1c43aa5
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/b0e0c4a1853a9c39bf256702e4201f5c/base/full_package_1.0.1.0.zip.007
+  out=full_package_1.0.1.0.zip.007
+  checksum=md5:b0e0c4a1853a9c39bf256702e4201f5c
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/2db22a06a79338c6ea5b3fb9cd6c705d/base/full_package_1.0.1.0.zip.008
+  out=full_package_1.0.1.0.zip.008
+  checksum=md5:2db22a06a79338c6ea5b3fb9cd6c705d
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/3842d809b5f53071ccc462b90e6dec57/base/full_package_1.0.1.0.zip.009
+  out=full_package_1.0.1.0.zip.009
+  checksum=md5:3842d809b5f53071ccc462b90e6dec57
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/8b24b2bdcbc9030250e3bbafa83b21e9/base/full_package_1.0.1.0.zip.010
+  out=full_package_1.0.1.0.zip.010
+  checksum=md5:8b24b2bdcbc9030250e3bbafa83b21e9
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/4cae3a1636a89ee02b857049a38faf76/base/full_package_1.0.1.0.zip.011
+  out=full_package_1.0.1.0.zip.011
+  checksum=md5:4cae3a1636a89ee02b857049a38faf76
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/b39aa902c193666b48558965a27298e2/base/full_package_1.0.1.0.zip.012
+  out=full_package_1.0.1.0.zip.012
+  checksum=md5:b39aa902c193666b48558965a27298e2
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/901c11a44ad69064d72e7148a61c45d9/base/full_package_1.0.1.0.zip.013
+  out=full_package_1.0.1.0.zip.013
+  checksum=md5:901c11a44ad69064d72e7148a61c45d9
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/078a5b0592645e3f3328e92cc56532b8/base/full_package_1.0.1.0.zip.014
+  out=full_package_1.0.1.0.zip.014
+  checksum=md5:078a5b0592645e3f3328e92cc56532b8
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/029e95f7358d138d9dabc32a17eb5702/base/full_package_1.0.1.0.zip.015
+  out=full_package_1.0.1.0.zip.015
+  checksum=md5:029e95f7358d138d9dabc32a17eb5702
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/91c114538ff44e1d02a00b3940267021/base/full_package_1.0.1.0.zip.016
+  out=full_package_1.0.1.0.zip.016
+  checksum=md5:91c114538ff44e1d02a00b3940267021
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/b20cfd1a5af768ef938d8ab8c230c38e/base/full_package_1.0.1.0.zip.017
+  out=full_package_1.0.1.0.zip.017
+  checksum=md5:b20cfd1a5af768ef938d8ab8c230c38e
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/7c72e64b1b9d9e8fb50681ea76ffe442/base/full_package_1.0.1.0.zip.018
+  out=full_package_1.0.1.0.zip.018
+  checksum=md5:7c72e64b1b9d9e8fb50681ea76ffe442
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/3f2b9039893d57b419f46956e7bd1d21/base/full_package_1.0.1.0.zip.019
+  out=full_package_1.0.1.0.zip.019
+  checksum=md5:3f2b9039893d57b419f46956e7bd1d21
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/9985e42bd21321cfc2d81349215b53c7/base/full_package_1.0.1.0.zip.020
+  out=full_package_1.0.1.0.zip.020
+  checksum=md5:9985e42bd21321cfc2d81349215b53c7
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/db26951c1dfba680b0e34d5fb09a5b40/base/full_package_1.0.1.0.zip.021
+  out=full_package_1.0.1.0.zip.021
+  checksum=md5:db26951c1dfba680b0e34d5fb09a5b40
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/8585e4382fe851db3168bc384b02da90/base/full_package_1.0.1.0.zip.022
+  out=full_package_1.0.1.0.zip.022
+  checksum=md5:8585e4382fe851db3168bc384b02da90
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/545277f8a236d869e409401ecbbef32d/base/full_package_1.0.1.0.zip.023
+  out=full_package_1.0.1.0.zip.023
+  checksum=md5:545277f8a236d869e409401ecbbef32d
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/d914a3dc31b43289cbca8a7b71f518dd/base/full_package_1.0.1.0.zip.024
+  out=full_package_1.0.1.0.zip.024
+  checksum=md5:d914a3dc31b43289cbca8a7b71f518dd
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/ffbde2886bd9a2cfd53371462d160c03/base/full_package_1.0.1.0.zip.025
+  out=full_package_1.0.1.0.zip.025
+  checksum=md5:ffbde2886bd9a2cfd53371462d160c03
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/99d33546a9e2717d74652b175b47b2c0/base/full_package_1.0.1.0.zip.026
+  out=full_package_1.0.1.0.zip.026
+  checksum=md5:99d33546a9e2717d74652b175b47b2c0
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/842c520ddec131801b4de923dc840a65/base/full_package_1.0.1.0.zip.027
+  out=full_package_1.0.1.0.zip.027
+  checksum=md5:842c520ddec131801b4de923dc840a65
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/4b759ca48bf384f3c000fa4b0ff1f833/base/full_package_1.0.1.0.zip.028
+  out=full_package_1.0.1.0.zip.028
+  checksum=md5:4b759ca48bf384f3c000fa4b0ff1f833
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/293076d075a221e281fcd1be36c260e0/base/full_package_1.0.1.0.zip.029
+  out=full_package_1.0.1.0.zip.029
+  checksum=md5:293076d075a221e281fcd1be36c260e0
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/b845a22184521f2d45620d57463ab2fe/base/full_package_1.0.1.0.zip.030
+  out=full_package_1.0.1.0.zip.030
+  checksum=md5:b845a22184521f2d45620d57463ab2fe
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/79d51a50001e42723f28d32da8ef0df2/base/full_package_1.0.1.0.zip.031
+  out=full_package_1.0.1.0.zip.031
+  checksum=md5:79d51a50001e42723f28d32da8ef0df2
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/353eb68ddad78ae54c2367c79812751b/base/full_package_1.0.1.0.zip.032
+  out=full_package_1.0.1.0.zip.032
+  checksum=md5:353eb68ddad78ae54c2367c79812751b
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/675a955c8bbb9392a5c77838a3a8e244/base/full_package_1.0.1.0.zip.033
+  out=full_package_1.0.1.0.zip.033
+  checksum=md5:675a955c8bbb9392a5c77838a3a8e244
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/bb4da744e6e45c5f14654910624f390a/base/full_package_1.0.1.0.zip.034
+  out=full_package_1.0.1.0.zip.034
+  checksum=md5:bb4da744e6e45c5f14654910624f390a
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/7d8b6ceea3df97f1d3c78b0957f55950/base/full_package_1.0.1.0.zip.035
+  out=full_package_1.0.1.0.zip.035
+  checksum=md5:7d8b6ceea3df97f1d3c78b0957f55950
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/6387d210af5d5f442a16bda24838d686/base/full_package_1.0.1.0.zip.036
+  out=full_package_1.0.1.0.zip.036
+  checksum=md5:6387d210af5d5f442a16bda24838d686
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/dfab6b1dc9b08020c7971a78a82d149a/base/full_package_1.0.1.0.zip.037
+  out=full_package_1.0.1.0.zip.037
+  checksum=md5:dfab6b1dc9b08020c7971a78a82d149a
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/9ab0c5e1e8e76280bf97905bd51010cd/base/full_package_1.0.1.0.zip.038
+  out=full_package_1.0.1.0.zip.038
+  checksum=md5:9ab0c5e1e8e76280bf97905bd51010cd
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/a927f851f2e65b70fd5fee357fa72914/base/full_package_1.0.1.0.zip.039
+  out=full_package_1.0.1.0.zip.039
+  checksum=md5:a927f851f2e65b70fd5fee357fa72914
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/d1fd9e042711d8bb5d65b147c4759b05/base/full_package_1.0.1.0.zip.040
+  out=full_package_1.0.1.0.zip.040
+  checksum=md5:d1fd9e042711d8bb5d65b147c4759b05
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/3db6a4a4774cc282cd634c8f298cae03/base/full_package_1.0.1.0.zip.041
+  out=full_package_1.0.1.0.zip.041
+  checksum=md5:3db6a4a4774cc282cd634c8f298cae03
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/6bf84210f118f3333ecf1fd3b2428c84/base/full_package_1.0.1.0.zip.042
+  out=full_package_1.0.1.0.zip.042
+  checksum=md5:6bf84210f118f3333ecf1fd3b2428c84
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/6b689cef6e04a907cafc00d6b4e55e26/base/full_package_1.0.1.0.zip.043
+  out=full_package_1.0.1.0.zip.043
+  checksum=md5:6b689cef6e04a907cafc00d6b4e55e26
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/665e4a0c85c363ea4032bd7d16afcabb/base/full_package_1.0.1.0.zip.044
+  out=full_package_1.0.1.0.zip.044
+  checksum=md5:665e4a0c85c363ea4032bd7d16afcabb
+https://sppkgprod.silverpalacegame.com/cli/app/20261212140234_qwmjimL9mzMBodGV/e8834f06381661428e910fd97e7165e6/base/full_package_1.0.1.0.zip.045
+  out=full_package_1.0.1.0.zip.045
+  checksum=md5:e8834f06381661428e910fd97e7165e6
